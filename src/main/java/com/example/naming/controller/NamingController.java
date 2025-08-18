@@ -1,4 +1,4 @@
-package com.example.naming.contorller;
+package com.example.naming.controller;
 
 import com.example.naming.dto.NamingRequest;
 import com.example.naming.dto.NamingResponse;

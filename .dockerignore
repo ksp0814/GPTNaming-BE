@@ -1,0 +1,24 @@
+# Gradle 빌드 결과물
+build/
+.gradle/
+
+# IDE 파일
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS 파일
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# 로그 파일
+*.log
+
+# 임시 파일
+*.tmp
+*.temp
