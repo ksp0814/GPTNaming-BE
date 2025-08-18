@@ -38,3 +38,6 @@ out/
 
 application.properties
 application.yml
+
+# 민감한 키 파일
+*.pem
