@@ -69,5 +69,6 @@ jobs:
           sudo docker run -d \
             --name naming-app \
             -p 8080:8080 \
+            -e OPENAI_API_KEY="${{ secrets.OPENAI_API_KEY }}" \
             --restart unless-stopped \
             ${{ secrets.DOCKER_USERNAME }}/naming-app:latest
